@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Env file (root)
+.env
+
+# React build/dist
+frontend/build
+frontend/dist
+
+# Logs
+npm-debug.log
+yarn-error.log
+
